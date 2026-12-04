@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prokope · UI/UX design and development agency in Hong Kong</title>
+<meta name="description" content="Complex websites and digital products, built and delivered on time. Simple websites from HK$25k to 45k, complex custom and AI powered websites on request.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Prokope · UI/UX design and development agency">
+<meta property="og:description" content="Complex websites and digital products. Built and delivered on time.">
+<meta property="og:image" content="https://hello.proko.pe/assets/work/cover-pergamon.jpg">
+<link rel="icon" href="assets/prokope-logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/ClarityCity-Medium.otf" as="font" type="font/otf" crossorigin>
+<style>
+@font-face{font-family:"Clarity City";src:url("assets/fonts/ClarityCity-Regular.otf") format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Clarity City";src:url("assets/fonts/ClarityCity-Medium.otf") format("opentype");font-weight:500;font-display:swap}
+*{box-sizing:border-box}
+html{overflow-x:clip;background:#08090a;scrollbar-width:thin;scrollbar-color:#3a3d42 #08090a}
+body{margin:0;overflow-x:clip;background:#08090a;color:#f7f8f8;font-family:"Clarity City",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:.01em;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.s{color:#0072ce}
+.label{font-size:13px;color:#8a8f98}
+.muted{color:#8a8f98}.dim{color:#62666d}
+.line{border-top:1px solid rgba(255,255,255,.08)}
+
+.top{height:92px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.08)}
+.top img{display:block;height:52px;width:auto;margin-left:-6px}
+.top .meta{display:flex;gap:28px;font-size:13px;color:#8a8f98}
+.top .meta a{color:#f7f8f8}
+
+.hero{padding-top:44px;display:grid;grid-template-columns:1fr 270px;gap:48px;align-items:end}
+h1{margin:20px 0 0 -.04em;font-size:48px;line-height:1.05;font-weight:500;letter-spacing:-.045em;text-wrap:balance}
+.intro{margin:20px 0 0;max-width:700px;font-size:16px;line-height:1.55;color:#8a8f98}
+.stats{border-left:1px solid rgba(255,255,255,.08)}
+.stat{padding:18px 0 18px 24px}
+.stat+.stat{border-top:1px solid rgba(255,255,255,.08)}
+.stat:first-child{padding-top:0}.stat:last-child{padding-bottom:0}
+.stat b{display:block;font-size:34px;font-weight:500;letter-spacing:-.04em}
+.stat span{display:block;margin-top:4px;font-size:13px;color:#8a8f98}
+
+section.block{margin-top:56px;padding-top:36px;border-top:1px solid rgba(255,255,255,.08)}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:24px}
+h2{margin:14px 0 0;font-size:30px;line-height:1.15;font-weight:500;letter-spacing:-.035em}
+.offers{margin-top:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.offer{padding:22px 24px;border:1px solid rgba(255,255,255,.1);border-radius:14px;background:#0d0e0f;display:flex;flex-direction:column}
+.offer.hi{border-color:#0072ce;background:linear-gradient(180deg,rgba(0,114,206,.16),rgba(0,114,206,.04))}
+.offer .n{font-size:12px;color:#62666d}.offer.hi .n{color:#6fb2ff}
+.offer h3{margin:10px 0 0;font-size:21px;font-weight:500;letter-spacing:-.03em}
+.offer p{margin:10px 0 0;font-size:14px;line-height:1.55;color:#8a8f98}.offer.hi p{color:#b4b8bf}
+.offer .price{margin-top:auto;padding-top:20px}
+.offer .price small{display:block;font-size:12px;color:#62666d}.offer.hi .price small{color:#8a8f98}
+.offer .price b{display:block;margin-top:4px;font-size:26px;font-weight:500;letter-spacing:-.035em}
+.services{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 26px;font-size:13px;color:#8a8f98}
+
+.work{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{display:block;padding:8px 8px 28px;border:1px solid rgba(255,255,255,.08);border-radius:14px;background:#0d0e0f;transition:border-color .3s}
+.card:hover{border-color:rgba(255,255,255,.18)}
+.cover{position:relative;aspect-ratio:1200/750;overflow:hidden;border-radius:10px;border:1px solid rgba(255,255,255,.08);background:#0b0c0d}
+.cover img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.card:hover .cover img{transform:scale(1.03)}
+.card .body{padding:24px 16px 0}
+.card .name{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:28px;font-weight:500;letter-spacing:-.035em}
+.card .name svg{width:18px;height:18px;flex-shrink:0;transition:transform .3s}
+.card:hover .name svg{transform:translateX(4px)}
+.card p{margin:10px 0 0;font-size:16px;line-height:1.5;color:#8a8f98}
+.card .kpi{margin-top:20px;display:flex;gap:10px;align-items:baseline}
+.card .kpi b{font-size:32px;font-weight:500;letter-spacing:-.04em}
+.card .kpi span{font-size:14px;color:#8a8f98}
+
+.proof{margin-top:16px;display:grid;grid-template-columns:1fr 330px;gap:14px}
+.box{padding:22px 28px;border:1px solid rgba(255,255,255,.08);border-radius:12px;background:#0d0e0f}
+.quote{margin:0;font-size:17px;line-height:1.5;letter-spacing:-.01em}
+.who{margin-top:14px;font-size:13px;color:#8a8f98}
+
+footer{margin-top:56px;min-height:120px;border-top:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:space-between;gap:32px;padding:16px 0}
+footer .info{display:flex;gap:48px;font-size:13px;line-height:1.6;color:#8a8f98}
+footer .info .k{color:#62666d}
+footer .info a{color:#f7f8f8}
+
+/* signature CTA: thick corner tick that wraps the label on hover and throws sparks */
+.cta{display:inline-flex;align-items:center;min-height:44px;padding:16px 24px 18px 12px;margin:-16px -24px -18px -12px;color:#f7f8f8;font-weight:500;letter-spacing:-.01em;outline:none}
+.cta .lb{position:relative;display:inline-block;white-space:nowrap}
+.cta svg{position:absolute;overflow:visible;pointer-events:none}
+.cta.l{font-size:20px}.cta.m{font-size:15px}.cta.xl{font-size:24px}
+.cta:focus-visible .lb{text-decoration:underline;text-underline-offset:6px}
+
+@media (max-width: 900px){
+  .wrap{padding:0 20px}
+  .top{height:76px}.top img{height:40px}
+  .top .meta span{display:none}
+  .hero{grid-template-columns:1fr;gap:32px;padding-top:36px}
+  h1{font-size:36px}
+  .stats{border-left:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.08);padding-top:20px}
+  .stat,.stat:first-child,.stat:last-child{padding:0 8px 0 0}
+  .stat+.stat{border-top:0;border-left:1px solid rgba(255,255,255,.08);padding-left:12px}
+  .stat b{font-size:24px}.stat span{font-size:12px}
+  .head{flex-direction:column;align-items:flex-start;gap:8px}
+  h2{font-size:24px}
+  .offers,.work,.proof{grid-template-columns:1fr}
+  .card .name{font-size:22px}.card p{font-size:15px}.card .kpi b{font-size:26px}
+  footer{flex-direction:column;align-items:flex-start;padding:28px 0 36px}
+  footer .info{flex-direction:column;gap:16px}
+  .services{gap:8px 18px}
+  .cta.m{margin-right:0;padding-right:12px}
+}
+@media (prefers-reduced-motion: reduce){.card .cover img,.card .name svg{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a href="https://www.proko.pe" target="_blank" rel="noopener" aria-label="Prokope website"><img src="assets/prokope-logo.svg" alt="Prokope"></a>
+    <div class="meta"><span>UI/UX design and development agency</span><span><span class="s">/</span> Hong Kong</span><a href="https://www.proko.pe" target="_blank" rel="noopener">proko.pe</a></div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <div class="label"><span class="s">/</span> who we are</div>
+        <h1>Complex websites and digital products. Built and delivered on time.</h1>
+        <p class="intro">We are a UI/UX design and development agency in Hong Kong, working with scaleups and large institutions in Hong Kong and Europe. We design with AI under human supervision, so every site gets ideas that were not possible before.</p>
+        <div style="margin-top:34px"><a class="cta l" data-spark data-loop="6000" href="https://www.proko.pe" target="_blank" rel="noopener"><span class="lb">Visit our website</span></a></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>50+</b><span>projects shipped</span></div>
+        <div class="stat"><b>2 weeks</b><span>sprints, with progress you can see</span></div>
+        <div class="stat"><b>HK + EU</b><span>clients, across both time zones</span></div>
+      </div>
+    </div>
+
+    <section class="block">
+      <div class="head">
+        <div>
+          <div class="label"><span class="s">/</span> what we do</div>
+          <h2>From a simple site to 600 pages.</h2>
+        </div>
+        <div class="label dim">Built in Webflow, or custom with Laravel and React</div>
+      </div>
+      <div class="offers">
+        <div class="offer hi">
+          <div class="n">01</div>
+          <h3>Simple websites, still unique</h3>
+          <p>Up to 10 pages with custom design, graphics and animation we create with AI. Live in under 3 weeks.</p>
+          <div class="price"><small>Fixed price</small><b>HK$25k to 45k</b></div>
+        </div>
+        <div class="offer">
+          <div class="n">02</div>
+          <h3>Complex custom websites</h3>
+          <p>60+ pages and many teams to sign off. Every page, owner and status in one live sitemap, from audit to launch.</p>
+          <div class="price"><small>Scoped with you</small><b>Price on request</b></div>
+        </div>
+        <div class="offer">
+          <div class="n">03</div>
+          <h3>AI powered websites</h3>
+          <p>AI search and assistants built on your content, or a tool you built with AI, hosted and secured for your clients.</p>
+          <div class="price"><small>Scoped with you</small><b>Price on request</b></div>
+        </div>
+      </div>
+      <div class="services"><span><span class="s">/</span> analytics and insights</span><span><span class="s">/</span> UX architecture and sitemap</span><span><span class="s">/</span> UI design</span><span><span class="s">/</span> custom development</span><span><span class="s">/</span> web animation</span><span><span class="s">/</span> AI tool launch</span></div>
+    </section>
+
+    <section class="block">
+      <div class="head" style="flex-direction:row;align-items:center">
+        <div class="label"><span class="s">/</span> our work</div>
+        <a class="cta m" data-spark href="https://www.proko.pe/work" target="_blank" rel="noopener"><span class="lb">See all our work</span></a>
+      </div>
+      <div class="work">
+        <a class="card" href="https://www.proko.pe/work" target="_blank" rel="noopener">
+          <div class="cover"><img src="assets/work/cover-pergamon.jpg" alt="Pergamon website" loading="lazy"></div>
+          <div class="body"><div class="name">Pergamon<svg aria-hidden="true" viewBox="0 0 61 62"><path d="M0 31H53M30 7.5L53.5 31L30 54.5" fill="none" stroke="#0072ce" stroke-width="9"/></svg></div><p>A launch site for a technical SaaS product.</p><div class="kpi"><b>327</b><span>client sign ups</span></div></div>
+        </a>
+        <a class="card" href="https://www.proko.pe/work" target="_blank" rel="noopener">
+          <div class="cover"><img src="assets/work/cover-university-hong-kong.jpg" alt="University website in Hong Kong" loading="lazy"></div>
+          <div class="body"><div class="name">A university in Hong Kong<svg aria-hidden="true" viewBox="0 0 61 62"><path d="M0 31H53M30 7.5L53.5 31L30 54.5" fill="none" stroke="#0072ce" stroke-width="9"/></svg></div><p>From 595 messy pages to 148, on one design system.</p><div class="kpi"><b>132</b><span>reusable components</span></div></div>
+        </a>
+        <a class="card" href="https://www.proko.pe/work" target="_blank" rel="noopener">
+          <div class="cover"><img src="assets/work/cover-homebase.jpg" alt="Homebase platform" loading="lazy"></div>
+          <div class="body"><div class="name">Homebase<svg aria-hidden="true" viewBox="0 0 61 62"><path d="M0 31H53M30 7.5L53.5 31L30 54.5" fill="none" stroke="#0072ce" stroke-width="9"/></svg></div><p>A rental platform for remote workers, from research to launch.</p><div class="kpi"><b>450+</b><span>features shipped</span></div></div>
+        </a>
+        <a class="card" href="https://www.proko.pe/work" target="_blank" rel="noopener">
+          <div class="cover"><img src="assets/work/cover-fanswifi.jpg" alt="FansWifi website on a laptop" loading="lazy"></div>
+          <div class="body"><div class="name">FansWifi<svg aria-hidden="true" viewBox="0 0 61 62"><path d="M0 31H53M30 7.5L53.5 31L30 54.5" fill="none" stroke="#0072ce" stroke-width="9"/></svg></div><p>A WiFi marketing platform, explained in four steps.</p><div class="kpi"><b>60</b><span>screens designed</span></div></div>
+        </a>
+      </div>
+    </section>
+
+    <div class="proof">
+      <div class="box">
+        <p class="quote">“We sell a technical SaaS product to a very specific market. Prokope built a website that makes it clear to people who’ve never heard of it, and now it sells for us.”</p>
+        <div class="who">Michael Keppe <span class="dim">· Co-Founder, CEO at Pergamon</span></div>
+      </div>
+      <div class="box">
+        <div class="label"><span class="s">/</span> giving back</div>
+        <p style="margin:12px 0 0;font-size:15px;line-height:1.5">Every project funds a free workshop in Indonesia, where 30 public school students learn real digital skills.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <a class="cta xl" data-spark href="https://www.proko.pe/contact" target="_blank" rel="noopener"><span class="lb">Contact us</span></a>
+    <div class="info">
+      <div><div class="k">Web</div><a href="https://www.proko.pe" target="_blank" rel="noopener">proko.pe</a></div>
+      <div><div class="k">Office</div><div>9th Floor, Smart Space 3, Core C<br>Cyberport, 100 Cyberport Rd, Hong Kong</div></div>
+    </div>
+  </footer>
+</div>
+
+<script>
+(() => {
+  const NS = 'http://www.w3.org/2000/svg';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ACCENT = '#0072ce', DUR = 950, M = 60;
+  document.querySelectorAll('[data-spark]').forEach((a) => {
+    const lb = a.querySelector('.lb');
+    const svg = document.createElementNS(NS, 'svg');
+    const path = document.createElementNS(NS, 'path');
+    path.setAttribute('fill', 'none'); path.setAttribute('stroke', ACCENT);
+    path.setAttribute('stroke-width', '3'); path.setAttribute('stroke-linejoin', 'miter');
+    svg.setAttribute('aria-hidden', 'true'); svg.appendChild(path); lb.appendChild(svg);
+    const g = document.createElementNS(NS, 'g'); svg.appendChild(g);
+    let geo, p = 0, hov = false, user = false, raf = null, last = null, sim = [];
+
+    function measure() {
+      const w = lb.offsetWidth, h = lb.offsetHeight;
+      const L = -10, T = -9, R = w + 10, B = h + 7, W = R - L, H = B - T, per = 2 * (W + H), rA = 28, rB = 8;
+      const sm = rB + (per - rA - rB) / 2; let mL, mT;
+      if (sm <= H) { mL = R; mT = B - sm; } else if (sm <= H + W) { mL = R - (sm - H); mT = T; }
+      else if (sm <= 2 * H + W) { mL = L; mT = T + (sm - H - W); } else { mL = L + (sm - 2 * H - W); mT = B; }
+      geo = { L, T, R, B, W, H, per, rA, rB, mL, mT };
+      svg.setAttribute('width', W + 2 * M); svg.setAttribute('height', H + 2 * M);
+      svg.style.left = (L - M) + 'px'; svg.style.top = (T - M) + 'px';
+      const ox = M - L, oy = M - T;
+      path.setAttribute('d', `M${mL + ox} ${T + oy} L${R + ox} ${T + oy} L${R + ox} ${B + oy} L${L + ox} ${B + oy} L${L + ox} ${T + oy} Z`);
+      draw();
+    }
+    function draw() {
+      const { per, rA, rB, mL, R, H } = geo;
+      const e = p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+      const grow = e * (per - rA - rB) / 2, sB = rB + grow, sA = rA + grow;
+      const lead = Math.max(0, (R - mL) + H - sB), len = Math.min(per, sA + sB);
+      path.setAttribute('stroke-dasharray', `0 ${lead.toFixed(2)} ${len.toFixed(2)} ${(per * 2).toFixed(2)}`);
+      const ox = M - geo.L, oy = M - geo.T;
+      while (g.childNodes.length > sim.length) g.lastChild.remove();
+      while (g.childNodes.length < sim.length) g.appendChild(document.createElementNS(NS, 'rect'));
+      sim.forEach((pt, i) => {
+        const r = g.childNodes[i];
+        r.setAttribute('x', (pt.x + ox - pt.s / 2).toFixed(2)); r.setAttribute('y', (pt.y + oy - pt.s / 2).toFixed(2));
+        r.setAttribute('width', pt.s.toFixed(2)); r.setAttribute('height', pt.s.toFixed(2));
+        r.setAttribute('fill', pt.c); r.setAttribute('opacity', Math.max(0, pt.o).toFixed(3));
+      });
+    }
+    function spawn() {
+      if (reduce) return;
+      sim = [];
+      for (let i = 0; i < 12; i++) {
+        const ang = -Math.PI / 2 + (i / 11 - .5) * Math.PI * .85 + (Math.random() - .5) * .25, sp = 70 + Math.random() * 90;
+        sim.push({ x: geo.mL, y: geo.mT - 3, vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp, s: 2 + Math.random() * 1.2, c: i % 3 === 0 ? ACCENT : '#f7f8f8', o: 1, rest: 0 });
+      }
+    }
+    function step(dt) {
+      const t = Math.min(.033, dt / 1000), floorOn = hov && p >= 1, { L, R, T, B } = geo;
+      sim = sim.filter((pt) => {
+        const py = pt.y; pt.vy += 900 * t; pt.x += pt.vx * t; pt.y += pt.vy * t;
+        const fy = T - 1.5 - pt.s / 2, over = pt.x >= L - 1.5 && pt.x <= R + 1.5;
+        if (floorOn && over && pt.y >= fy && py <= fy + .5) { pt.y = fy; pt.vy = Math.abs(pt.vy) < 30 ? 0 : -pt.vy * .6; pt.vx *= .72; }
+        if (floorOn && over && pt.vy === 0 && Math.abs(pt.y - fy) < .01) { pt.vx *= Math.max(0, 1 - 7 * t); pt.rest += dt; if (pt.rest > 900) pt.o -= dt / 450; }
+        if (!hov) pt.o -= dt / 500;
+        if (pt.y > B + 50) pt.o -= dt / 200;
+        return pt.o > 0;
+      });
+    }
+    function run() {
+      if (raf) return; last = null;
+      const tick = (now) => {
+        const dt = last == null ? 16 : Math.min(48, now - last); last = now;
+        const was = p;
+        if (hov) p = reduce ? 1 : Math.min(1, p + dt / DUR); else p = reduce ? 0 : Math.max(0, p - dt / (DUR * .6));
+        if (hov && p >= 1 && was < 1) spawn();
+        step(dt); draw();
+        const busy = hov ? p < 1 : p > 0;
+        raf = (busy || sim.length) ? requestAnimationFrame(tick) : null;
+      };
+      raf = requestAnimationFrame(tick);
+    }
+    const on = () => { user = true; hov = true; run(); };
+    const off = () => { user = false; hov = false; run(); };
+    a.addEventListener('mouseenter', on); a.addEventListener('mouseleave', off);
+    a.addEventListener('focus', on); a.addEventListener('blur', off);
+
+    const loop = +a.dataset.loop || 0;
+    if (loop && !reduce) {
+      const play = () => { if (user || document.hidden) return; hov = true; run(); setTimeout(() => { if (!user) { hov = false; run(); } }, 2600); };
+      setTimeout(play, 1200); setInterval(play, loop);
+    }
+    measure();
+    if (document.fonts) document.fonts.ready.then(measure);
+    addEventListener('resize', measure);
+  });
+})();
+</script>
+</body>
+</html>
